@@ -31,7 +31,10 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Dependency Inversion**: Does this solution implement `IHtmlPdfConvert`?
+- [ ] **Pluggability**: Is the solution self-contained and swappable?
+- [ ] **Registry Integration**: Is the solution registered in the central Registry?
+- [ ] **Testability**: Can this implementation be tested independently of the UI?
 
 ## Project Structure
 

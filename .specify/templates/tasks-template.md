@@ -60,14 +60,9 @@ description: "Task list template for feature implementation"
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-Examples of foundational tasks (adjust based on your project):
-
-- [ ] T004 Setup database schema and migrations framework
-- [ ] T005 [P] Implement authentication/authorization framework
-- [ ] T006 [P] Setup API routing and middleware structure
-- [ ] T007 Create base models/entities that all stories depend on
-- [ ] T008 Configure error handling and logging infrastructure
-- [ ] T009 Setup environment configuration management
+- [ ] T004 Define/Verify `IHtmlPdfConvert` interface in `app/src/main/java/tokyo/isseikuzumaki/html2pdf/IHtmlPdfConvert.kt`
+- [ ] T005 Setup/Update Registry for dependency injection in `app/src/main/java/tokyo/isseikuzumaki/html2pdf/Registry.kt`
+- [ ] T006 [P] Configure base error handling for PDF conversion
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
